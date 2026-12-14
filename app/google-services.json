@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "130706845737",
+    "firebase_url": "https://paymate-da62e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "paymate-da62e",
+    "storage_bucket": "paymate-da62e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130706845737:android:abec5ac3fc21ce1a232c38",
+        "android_client_info": {
+          "package_name": "com.example.paymate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZlbso5U0XW4iCr8THxj7ozzY7ows_Odo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardElevation="0dp"
+
+    app:cardBackgroundColor="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:orientation="vertical"
+        android:background="@color/white">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:id="@+id/image"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RelativeLayout
+                    android:layout_width="85dp"
+                    android:layout_height="85dp"
+                    android:background="@drawable/circle_back">
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@+id/user_img"
+                        android:layout_width="70dp"
+                        android:layout_height="70dp"
+                        android:layout_centerInParent="true"
+                        android:background="@drawable/paymate"
+                        android:scaleType="centerCrop"
+                        app:riv_oval="true" />
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_gravity="center_vertical"
+
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/user_FullName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/lexend"
+                        android:textStyle="bold"
+                        android:text="User Fullname"
+                        android:textColor="@color/black"
+                        android:textSize="20sp" />
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/employee_id"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/lexend"
+                            android:text="Employee ID"
+                            android:textColor="@color/black"
+                            android:textSize="17sp" />
+                    </LinearLayout>
+
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:gravity="right"
+                android:layout_marginEnd="20dp"
+                android:fontFamily="@font/lexend"
+                android:text="Loan Type"
+                android:textColor="@color/gray"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/loan_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:fontFamily="@font/lexend"
+                android:text="Loading.."
+                android:textColor="@color/black"
+                android:textSize="19sp" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginEnd="20dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/lexend"
+                android:gravity="right"
+                android:text="Loan Status"
+                android:textColor="@color/gray"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/loan_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:fontFamily="@font/lexend"
+                android:textAllCaps="true"
+                android:text="Loading.."
+                android:textColor="@color/black"
+                android:textSize="19sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:fontFamily="@font/lexend"
+                android:text="Loan Amount"
+                android:gravity="right"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/gray"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/loan_amount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:fontFamily="@font/lexend"
+                android:text="Loading.."
+                android:textColor="@color/black"
+                android:textSize="19sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:fontFamily="@font/lexend"
+                android:gravity="right"
+                android:layout_marginEnd="20dp"
+                android:text="Months to Pay"
+                android:textColor="@color/gray"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/loan_months"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:fontFamily="@font/lexend"
+                android:text="Loading.."
+                android:textColor="@color/black"
+                android:textSize="19sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:fontFamily="@font/lexend"
+                android:text="Interest Rate"
+
+                android:gravity="right"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/gray"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/loan_interest_rate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:fontFamily="@font/lexend"
+                android:text="Loading.."
+                android:textColor="@color/black"
+                android:textSize="19sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:fontFamily="@font/lexend"
+                android:text="Loan Interest"
+                android:gravity="right"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/gray"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/loan_interest"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:fontFamily="@font/lexend"
+                android:text="Loading.."
+                android:textColor="@color/black"
+                android:textSize="19sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:fontFamily="@font/lexend"
+                android:text="Service Charge"
+                android:gravity="right"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/gray"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/loan_charge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:fontFamily="@font/lexend"
+                android:text="Loading.."
+                android:textColor="@color/black"
+                android:textSize="19sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:fontFamily="@font/lexend"
+                android:text="Take Home Loan"
+                android:gravity="right"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/gray"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/take_home_loan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:fontFamily="@font/lexend"
+                android:text="Loading.."
+                android:textColor="@color/black"
+                android:textSize="19sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:fontFamily="@font/lexend"
+                android:text="Monthly \nAmortization"
+                android:gravity="right"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/gray"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/loan_monthly"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                android:fontFamily="@font/lexend"
+                android:text="Loading.."
+                android:textColor="@color/black"
+                android:textSize="19sp" />
+        </LinearLayout>
+
+
+
+
+
+
+
+    </LinearLayout>
+
+
+</androidx.cardview.widget.CardView>
